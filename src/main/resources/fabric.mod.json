@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "gearworks",
+  "version": "1.0.0",
+  "name": "Gearworks",
+  "description": "A small original factory-themed expansion: mechanical parts, a tool, and utility commands.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.gearworks.GearworksMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
